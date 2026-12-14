@@ -1,18 +1,28 @@
 # Movie Genre Classification
 
+## Objective
+To predict movie genres using movie titles and plot descriptions.
+
+## Technologies Used
+- Python
+- Pandas
+- Scikit-learn
+- TF-IDF
+- Logistic Regression
+
 ## Dataset
-Put these four files in the `data/` folder:
-- `train_data.txt` — ID ::: TITLE ::: GENRE ::: DESCRIPTION
-- `test_data.txt` — ID ::: TITLE ::: DESCRIPTION
-- `test_data_solution.txt` — ID ::: TITLE ::: GENRE ::: DESCRIPTION
-- `description.txt` — dataset description
+The dataset contains movie IDs, titles, genres and descriptions.
 
-The large dataset files are not included in this project ZIP. Copy your downloaded files into `data/`.
+## Algorithm
+TF-IDF Vectorization and Logistic Regression.
 
-## Install and run
-```bash
-pip install -r requirements.txt
-python train.py
-```
+## How to Run
+1. Install requirements.
+2. Place the dataset files inside the data folder.
+3. Run python train.py.
 
-The script trains TF-IDF + Logistic Regression, reports validation metrics, predicts genres for the test file, and saves `movie_genre_predictions.csv`. If `test_data_solution.txt` exists, it also reports test-set metrics.
+## Output
+Predicts movie genres and saves them in a CSV file.
+
+## Author
+INIYAN PERUMAL B
